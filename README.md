@@ -4,7 +4,8 @@
 EtherCAT 기반 모션 제어와 센서 데이터 수집부터, 이상 탐지 모델 학습과 서빙까지 제조 현장의 데이터 흐름 전체를 다뤄왔습니다.
 
 - 🏭 HyVision System 차세대연구소 제어SW그룹 (2023.12 ~)
-- 🎓 컴퓨터공학 석사 (IIPLab) — 의료 영상 분할·분류 멀티태스크 학습
+- 🎓 컴퓨터공학 석사 (가천대학교 IIPLab) — 의료 영상 검출·분할·분류
+- 📄 IEEE Access 2023 제1저자 — [사랑니와 하치조신경 관계 분류](https://doi.org/10.1109/ACCESS.2023.3302271)
 - 🔭 지금 하는 것: [smart-factory-vision](https://github.com/jus1915/smart-factory-vision) — 산업 이상탐지(PatchCore) + VLM 결함 설명 + 실시간 추론 플랫폼
 
 ---
@@ -27,11 +28,17 @@ EtherCAT 기반 모션 제어와 센서 데이터 수집부터, 이상 탐지 �
 | [smart-factory-vision](https://github.com/jus1915/smart-factory-vision) | MVTec AD 기반 제품 불량 이상탐지와 위치 추정, VLM 결함 설명, 실시간 추론 파이프라인 |
 | [liver-fibrosis-multitask](https://github.com/jus1915/liver-fibrosis-multitask) | 간 섬유화 단계 분류와 영역 분할을 동시에 학습하는 멀티태스크 U-Net (석사 연구) |
 | [mlops-quickstart](https://github.com/jus1915/mlops-quickstart) | MLflow·Airflow·Docker로 재학습, 모델 자동 승격, 서빙까지 묶은 MLOps 파이프라인 |
-| [panoramic-m3-ian-segmentation](https://github.com/jus1915/panoramic-m3-ian-segmentation) | 치과 파노라마 X선의 사랑니·하치조신경 분할용 데이터 전처리 파이프라인 (석사 연구) |
+| [panoramic-m3-ian-segmentation](https://github.com/jus1915/panoramic-m3-ian-segmentation) | 사랑니·하치조신경 마스크 기반 관계 분류, CNN 대비 정확도 약 3% 향상 (IEEE Access 2023 제1저자) |
 
 **업무 프로젝트** (사내 코드라 비공개)
 - 모션 제어와 PHM 데이터 수집·분석 통합 데스크톱 애플리케이션 — EtherCAT 모션 제어 중 진동·토크 데이터를 실시간 수집하고 이상 탐지 추론까지 수행
 - 설비 예지보전(PHM) 데이터 플랫폼 — 센서 데이터 수집, 특징 추출, 고장 진단 모델 학습 파이프라인
+
+---
+
+### 📄 논문
+
+- **Y. Joo**, S.-Y. Moon, C. Choi, "Classification of the Relationship Between Mandibular Third Molar and Inferior Alveolar Nerve Based on Generated Mask Images," *IEEE Access*, vol. 11, pp. 81777–81786, 2023. [[DOI]](https://doi.org/10.1109/ACCESS.2023.3302271)
 
 ---
 
